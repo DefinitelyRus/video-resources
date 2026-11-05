@@ -34,52 +34,19 @@ It's just the place where you get stronger characters so you can complete harder
 *But is it, though?*
 <!-- TEXT: But is it, though? -->
 
-Obviously, *this* is a hack-and-slash.
-<!-- VIS: Combat simulation gameplay -->
+<!-- TODO: Record from here -->
+Cus if that's the case, why does the combat often feel like just a step to a larger goal?
+<!-- VIS: Combat gameplay -->
 
-This is *also* a hack-and-slash, just, now, there are some roguelike elements to it.
-<!-- VIS: Hollow zero gameplay -->
-
-This *too*, but as an extraction... slasher?
-<!-- VIS: Periodic Conquest gameplay -->
-<!-- TEXT: extraction ~~shooter~~ slasher -->
-
-But, how about this? Or this? Or even this?
-<!--
-VIS:
-1. story progression (any voiced split-view dialogue)
-2. chores like collecting store revenue, scratching lucky ticket
-3. limited-time event
--->
-
-Obviously, *those* **aren't** hack-and-slash.
-But they're also core parts of the game.
-Unlike alternate modes in other games, these are played just as much as the core modes.
-<!-- Add this somewhere else: So prominent, in fact, that they take up approximately **half** the total game time of an average session, assuming of course that you actually read through them. -->
-
-Lastly, games are just neatly wrapped challenges.
-And to have a challenge, the player must have a goal, be it extrinsic or **intrinsic**.
-Otherwise, what's the point, right?
-<!-- VIS: osu! gameplay -->
-
-<!-- TODO: If the next portion is skipped, retake this. -->
-So, what really *is* the end goal in Zenless Zone Zero?
-<!-- TEXT: What is the true goal in ZZZ? -->
-
-<!-- NOTE: Possibly remove? -->
-By the end of this video, you will have learned a little bit about game design, what Zenless really is, and bleak reality of where we allow our time and money to be spent.
-<!-- VIS:
-1. Godot footage
-2. ZZZ logo silhouette with "???"
-3. Burning money stock footage
--->
+Why does it feel like the goal isn't actually *this*, but rather *this*.
+<!-- VIS: Point at the S rating at the end of a combat level. -->
+<!-- VIS: Point at the Polychrome reward in the same end level screen. -->
+<!-- RECORD UNTIL HERE -->
 
 We'll come back to that.
 <!-- VIS: Dragging "questions.txt" to "do later" folder -->
 
 ## Gameplay Loops
-
-**(Retake)**
 
 <!-- BG: CS2 gameplay -->
 
@@ -158,7 +125,6 @@ So with this, we can call each level a *micro loop*, and when you finish it, you
 
 ## Undefined goals
 
-<!-- TODO: Retake S2 3:13. Weird pronunciation. -->
 But that's only so clear for linear games like Plants vs. Zombies or Call of Duty.
 <!-- VIS: PvZ and Call of Duty 1 banner/logo -->
 
@@ -182,11 +148,9 @@ But what's the overarching end goal for the macro loop?
 Does it even need one?
 <!-- VIS: A big "?" in the middle of the loop -->
 
-<!-- TODO: Retake S2 3:39. Take is hard to understand ("enough of a goal"). -->
 For many people, getting a high-score or an S or a **double** S is enough of a goal.
 <!-- VIS: S rank. Draw another S. -->
 
-<!-- TODO: Retake S2 3:44. Kinda weird. -->
 For others, it may be having a *\~larger\~* PP... score.
 <!-- VIS: Show syni's profile or something -->
 
@@ -199,7 +163,6 @@ So for this game, the overarching goal is **effectively** up to you.
 In the case with something like Minecraft, the actual game isn't *Minecraft*, at least in a technical sense.
 <!-- VIS: Minecraft gameplay, Minecraft logo crossed out in a 🚫 sign -->
 
-<!-- TODO: Retake S2 3:59. Weird intonation, fumbled voiceover, script edit -->
 That would be Bedwars, Survival, Cops & Robbers, Feed the Beast&mdash;Minecraft itself doesn't provide the gameplay loop, these do&mdash;Minecraft is just the platform wherein games could be made.
 <!-- VIS:
 - Bedwars gameplay
@@ -213,7 +176,6 @@ That would be Bedwars, Survival, Cops & Robbers, Feed the Beast&mdash;Minecraft 
 <!-- TITLE: What is the real goal in ZZZ? -->
 <!-- BG: ZZZ gameplay -->
 
-<!-- TODO: Retake S2 4:19 to 5:39. Tired voice. -->
 So, where does Zenless sit in all this?
 
 We know that a game must have a gameplay loop.
@@ -269,7 +231,6 @@ And, characters get a teaser trailer, a *gameplay* trailer, and maybe even a mus
 3. Music Video
 -->
 
-<!-- NOTE: Retake until here. -->
 Oh, don't forget about the birthday posts and collabs.
 <!-- VIS: Birthday community posts, collabs -->
 
@@ -295,7 +256,6 @@ Enterprise was.
 <!-- VIS: Enterprise png -->
 <!-- SFX: Enterprise voice line "Owari da!", distorted -->
 
-<!-- TODO: Retake S2 6:21 -->
 That same point carries across all the gacha games I've played: it's all about the characters.
 <!-- VIS: PNGs of 3 of the most popular characters in various gacha games -->
 
@@ -322,7 +282,6 @@ Almost universally in just about any gacha game, there are 2 main ways.
 
 Let's start with the one that most players do: get grinding.
 
-<!-- TODO: Retake S2 7:36. Updated script. -->
 - Commissions <!-- VIS: Interknot -->
 - Exploring <!-- VIS: Lost container -->
 - Being nosy <!-- VIS: Talking to NPCs -->
@@ -348,7 +307,6 @@ If you want more, *these* are your best bet, although 2 of them require your str
 
 <!-- VIS: Shiyu Defense, Deadly Assault, Hollow Zero Weekly commissions, Limited-time events -->
 
-<!-- TODO: Retake S2 8:19 onward. Incomplete. -->
 The game is so centered around collecting Polychrome&mdash;or rainbow duct tape&mdash;that there's an entire menu dedicated to telling you where to get them, how long they take to do, and how much you can expect.
 
 The thing is, this very menu also exposes the crux of the issue.
@@ -380,7 +338,7 @@ Because, of course, you only get the banner character 50% of the time by default
 
 That is to say, you would have spent 80 pulls, or **12,800** Polychrome, or over **5 weeks** of recurring rewards, just for a 51% chance to get the character you want.
 
-So if lost that 50/50, winning isn't actually winning, because you haven't won *enough*.
+So if you lost that 50/50, winning isn't actually winning, because you haven't won *enough*.
 
 <!-- VO: Savy -->
 
@@ -445,13 +403,39 @@ Oh, and don't forget, you still gotta have the best W-Engine that works for her 
 
 Remember those 2 modes I mentioned earlier?
 
-The difficulty scaling on those ramp up so much that it's virtually impossible to 100% beat unless you've practically fully maxed out 2&ndash;3 teams, with their signature W-Engines, **and** their duplicates, which&mdash;I reiterate&mdash;takes anywhere from 12,000 to 14,000 Polychrome **each**, just for an S-rank guarantee, that may or may not be the one you want.
+<!-- TODO: Retake from here -->
+The difficulty scaling on those ramp up so much that it's virtually impossible to 100% beat unless you have a PhD in Zenlessology and all the time in the world to spend grinding for a bi-weekly supply of a fraction of the pulls you need to get a single S-rank.
 
-So, the largest weekly-recurring sources of Polychrome are virtually inaccessible for anyone but the most diehard of players.
+So, the largest regular sources of Polychrome are basically inaccessible for anyone but the most diehard of players.
 
 ### Time investment
 
-In their defense, limited-time events and activity rewards tend to lessen the grind significantly, but I need to put something in context here.
+In their defense, limited-time events and activity rewards tend to lessen the grind significantly.
+
+Some might even argue "Hoyo is just stingy. Other gacha games throw free pulls at you all the time!" but I need to put something in context here.
+
+Have you ever experienced *this*?
+
+<!-- VIS: Me saying "Oh god, my dailies!" in an actual Barotrauma game night recording -->
+
+Or maybe even did *this*, just to get yourself that sweet, sweet Polychrome or whatever other currency?
+
+<!-- VIS: Skipping through dialogue and tutorials, rushing through an event. -->
+
+If you have, then it's working on *you*.
+
+We play games to have fun; perhaps unwind for the day, yet gacha games convinced us to sign up for what's basically a part-time job.
+
+Absolutely, some do find that fun, but a helluva lot more sure as hell don't.
+
+Giving out free pulls or shortening the grind doesn't change the dynamic whatsoever, it just masks it.
+
+If anything, making characters harder to get makes them way more valuable and sought after.
+
+I use Zenless as a case study precisely because, as I said earlier, it's ridiculously effective at turning this chore into something people will defend.
+
+For reference:
+<!-- Retake until here -->
 
 A CS2 match takes anywhere from 30 minutes to an hour for its macro loop to finish&mdash;a regular competitive match.
 
@@ -460,6 +444,10 @@ Plants vs. Zombies takes about 9 hours to complete levels 1 to 50.
 Skyrim takes about 35 hours for the mainline story.
 
 And, Terraria takes around 51 hours from creating a new world to defeating the Moon Lord.
+
+<!-- TODO: Insert take -->
+In these games, the time and money you spend leave you with a complete, fulfilling journey from start to finish, **on your own terms**.
+In contrast, Gacha games like Zenless stretch that investment over several weeks of daily check-ins, and all you get is, what, a **chance** to get a character?
 
 Even if we get 20 free pulls from event rewards, which is around what I expect for each banner, that's still 9,600 Polychrome or 8 weeks of recurring rewards **if** you can actually get them, and that's ignoring the time it takes to upgrade characters.
 
@@ -494,7 +482,6 @@ They don't care what you do with it.
 
 Live service titles like CS2 and Fortnite sure do have FOMO and regular play schemes as well&mdash;oh, don't mistake them for angels&mdash;but what's important is that you can win just as much regardless of whether you bought a skin, or a battlepass.
 
-<!-- TODO: Retake S1 17:41 onward. Losing energy. -->
 Whereas gacha games want you to play regularly enough to stay on top of mind, but not so much that you get burnt out, **if** you're a free-to-play, because the longer you stay, the more money they make.
 
 <!-- VO: Savy -->
@@ -560,8 +547,6 @@ The grand total scales up to the cost of a goddamn car!
 <!-- VIS: ($500 x 7) + ($500 x 6) = $6500 -->
 
 Oh, and if they want to speed up upgrading said character, well guess what: Monochrome can be converted to Polychrome, which can be converted to battery, so they don't have to wait as long.
-
-<!-- TODO: Verify this claim -->
 
 Not only is the game literally pay-to-win in a gameplay standpoint, it's **egregiously** pay-to-win.
 
