@@ -383,7 +383,7 @@ Since many of these games also have some kind of team mechanism, you'll **also**
 
 Now, Zenless has these "try them out" presets for each character that's good enough for the challenges you would normally face.
 
-Using my Arson team as an example, that would mean I would need this many of all these materials.
+Using my Tornado team as an example, that means I need this many of all these materials.
 
 <!-- VIS: A preview of all the mateirals as a grocery list -->
 
@@ -562,6 +562,39 @@ Even if you argue that the game is strictly a hack-and-slash, the game is still 
 I don't actually care whether the game is hack-and-slash or not; that's beside the point!
 
 It's that the game is so pay-to-win that you have to subject yourself to daily chores just to **gamble** and maybe get to play as the characters you like&mdash;that's my problem.
+
+<!-- TODO: INSERT INSERT INSERT -->
+
+*clap*
+
+I'm nearly done editing this video when I encountered this in my video feed.
+
+Despite everything I've said, I agree with a lot of the points provided: that the game is really well-made, and that Zenless is actually more forgiving than other gacha games.
+
+Coming from Genshin, I do think that the grass is indeed greener here, even today.
+
+**But**, holy smokes, the amount of copium in the air is enough to complete the opium war trilogy.
+<!-- VIS: Wikipedia pages for the 1st and 2nd Opium War, edited to read "Copium War" -->
+
+So, you're telling me, that because the game gives you much more leeway than others, it's suddenly the hero we've all been looking for?
+
+"Oh you've spat on my foot rather than my face&mdash;thank you very much! How kind of you."
+
+Hello?! You're still coerced into logging in daily to do chores, you know?
+
+You still spend $100 for less than a quarter of a guaranteed S-rank, you know?
+
+With that time **or** money, I could be playing a different game and having a novel experience, instead of doing the same thing over and over and over and over.
+
+Why?! Make it make sense!
+
+No matter how much time or budget you have, there is always a better alternative, I guarantee it!
+
+*(breaths, probably)*
+
+Everything else I'm about to say next is still true, but for the love of all the heavens, do something else. Please.
+
+<!-- STOP HERE -->
 
 ## Love-hate Relationship
 
