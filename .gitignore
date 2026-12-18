@@ -13,3 +13,4 @@
 // Krita save files
 *.kra.*
 *.kra~
+.vscode/settings.json
