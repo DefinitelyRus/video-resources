@@ -2,7 +2,7 @@
 
 One of the first steps to take when editing videos is to collect the assets you'll be using in it.
 This section explains how to obtain these assets, how to process them (if necessary), and how to organize them so that when it comes time to editing,
-you won't have to constantly switch tasks to collect or edit or search for a specific asset&mdash;at least, as few times as possible.
+you won't have to constantly switch tasks to collect, edit, or search for a specific asset&mdash;at least, as few times as possible.
 
 > [!IMPORTANT]
 > This document may be updated as the project progresses.
