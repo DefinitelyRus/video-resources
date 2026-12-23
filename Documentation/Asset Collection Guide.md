@@ -38,8 +38,6 @@ Using these solo can be great for adding variety, especially when the visuals be
 
 Icons are also preferred for tutorial-style videos, in place of actual footage. One example would be when showing which button on a controller to press&mdash;you can either show a video of someone pressing the left should button, or you can show its icon instead. Use whichever one as you see fit.
 
----
-
 **Logos**, on the other hand, are often used when the subject&mdash;usually a product or organization&mdash;is discussed in a fleeting manner.
 
 For example, if a video talks about fast food restaurants, a McDonald's logo should be used when it's the current subject for a given segment.
@@ -47,6 +45,11 @@ However, if the entire video is about McDonald's, it may be better to show vario
 Though, using their logo occasionally doesn't hurt either.
 
 ---
+
+In both cases, the image must have a transparency layer (like a PNG or WEBP).
+
+They should also be at least 250px on the shortest axis.
+If this requirement cannot be fulfilled, the the highest-quality version or an alternative (e.g. banner, non-transparent image) will suffice.
 
 You can get them for free from these sites:
 
@@ -77,8 +80,12 @@ Example:
 
 ![Image](/Media/Images/reddit_boycott_example_2.png)
 
-If you're not quite sure what part to capture, or if you think it's better shown in full screen, then a full-size screenshot is perfectly fine.
-We can always crop it later.
+If taking photos of an article or an entire webpage, prefer to use the browser's built-in capture tool, and capture a full-screen picture of the page.
+
+If only a specific part of the webpage is needed, like the example above, you may opt to use viewport screenshots or a normal cropped screenshot using the screen capture software of your choice.
+
+If you're unsure, you can just take a normal full-screen capture, either with your screen capture software or the browser's webpage capture tool;
+we can always crop it later.
 
 #### Screenshotting Software
 
@@ -156,3 +163,25 @@ Place files in accordance to where they belong in the script.
 For example, if the first section talks about a sword, `sword.jpg` should belong in `/media/1_swords/`.
 
 If you are primarily in charge of collecting assets, you should reorganize the files you see not in the right places when you got some time, unless asked otherwise.
+
+### Attribution
+
+All sourced media must be attributed in the project's `attribution.md` file in the following format:
+
+```md
+Source: (Webpage Title)\
+Provider: (User, individual, or organization's name)\
+URL: (Link to where the image was found, not to the image itself)
+
+---
+```
+
+Example
+
+> Source: Hatsune Miku - Wikipedia\
+> Provider: Wikipedia\
+> URL: <https://en.wikipedia.org/wiki/Hatsune_Miku>
+> 
+> ---
+
+This rule must be followed unless the source is registered in the public domain, widely used as an internet meme, if its origin cannot be traced, or if it was provided directly by the creator without explicit requirement for attribution (includes ourselves).
