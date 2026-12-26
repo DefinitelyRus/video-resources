@@ -33,9 +33,6 @@ If you maintain `assets-to-collect.md` as a checklist, generate or sync it from 
 - `(REPLACE: reason)` &mdash; A file exists on disk, along with a short note explaining *why* it needs redoing (e.g., `low res`, `cookie banner over headline`, `paywall modal`, `static PNG instead of animated GIF`).
 - `(MANUAL)` &mdash; Requires your own camera, personal gameplay, or a logged-in subscription to capture.
 
-> [!NOTE]
-> \*This section was written by Antigravity.
-
 ## Downloading media
 
 A good chunk of the visuals in any given video will likely be downloaded from the internet,
@@ -328,5 +325,7 @@ Before handing a project's `/media/` folder over to editing, run through these c
 | **Stock, Memes & Downloads** (`STOCK`, `MEME`, `DL`) | Visually verified to match the cue; opaque static images encoded as `.jpg`, transparent static images as `.png`, and `.gif` used only for multi-frame animations. |
 | **Project Sync** | Every file in `/media/` exists on disk with its final extension, is referenced in `Script.md` and `assets-to-collect.md` with zero missing or orphaned files, and has a clean, deduplicated entry in `attribution.md` (unless exempt). |
 
+## Disclaimers
+
 > [!NOTE]
-> \*This section was written by Antigravity.
+> \*Lines marked with an asterisk (\*) were written or modified by Antigravity.
